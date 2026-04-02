@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "NavtechAssessment.API\\NavtechAssessment.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "NavtechAssessment.MockSource\\NavtechAssessment.MockSource.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

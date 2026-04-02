@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "NavtechAssessment.API.Controllers.ConfigurationController",
+    "Method": "SaveConfiguration",
+    "RelativePath": "api/Configuration",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "System.Collections.Generic.List\u00601[[NavtechAssessment.Core.DTOs.SaveConfigRequestDto, NavtechAssessment.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NavtechAssessment.API.Controllers.ConfigurationController",
+    "Method": "GetConfiguration",
+    "RelativePath": "api/Configuration/{entity}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entity",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

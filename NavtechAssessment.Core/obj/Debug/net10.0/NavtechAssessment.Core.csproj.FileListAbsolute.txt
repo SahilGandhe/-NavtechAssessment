@@ -1,0 +1,11 @@
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Core\obj\Debug\net10.0\NavtechAssessment.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Core\obj\Debug\net10.0\NavtechAssessment.Core.AssemblyInfoInputs.cache
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Core\obj\Debug\net10.0\NavtechAssessment.Core.AssemblyInfo.cs
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Core\obj\Debug\net10.0\NavtechAssessment.Core.csproj.CoreCompileInputs.cache
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Core\bin\Debug\net10.0\NavtechAssessment.Core.deps.json
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Core\bin\Debug\net10.0\NavtechAssessment.Core.dll
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Core\bin\Debug\net10.0\NavtechAssessment.Core.pdb
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Core\obj\Debug\net10.0\NavtechAssessment.Core.dll
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Core\obj\Debug\net10.0\refint\NavtechAssessment.Core.dll
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Core\obj\Debug\net10.0\NavtechAssessment.Core.pdb
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Core\obj\Debug\net10.0\ref\NavtechAssessment.Core.dll

@@ -1,0 +1,15 @@
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Infrastructure\obj\Debug\net10.0\NavtechAssessment.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Infrastructure\obj\Debug\net10.0\NavtechAssessment.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Infrastructure\obj\Debug\net10.0\NavtechAssessment.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Infrastructure\obj\Debug\net10.0\NavtechAssessment.Infrastructure.AssemblyInfo.cs
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Infrastructure\obj\Debug\net10.0\NavtechAssessment.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Infrastructure\bin\Debug\net10.0\NavtechAssessment.Infrastructure.deps.json
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Infrastructure\bin\Debug\net10.0\NavtechAssessment.Infrastructure.dll
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Infrastructure\bin\Debug\net10.0\NavtechAssessment.Infrastructure.pdb
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Infrastructure\bin\Debug\net10.0\NavtechAssessment.Core.dll
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Infrastructure\bin\Debug\net10.0\NavtechAssessment.Core.pdb
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Infrastructure\obj\Debug\net10.0\NavtechA.7A5A4DBA.Up2Date
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Infrastructure\obj\Debug\net10.0\NavtechAssessment.Infrastructure.dll
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Infrastructure\obj\Debug\net10.0\refint\NavtechAssessment.Infrastructure.dll
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Infrastructure\obj\Debug\net10.0\NavtechAssessment.Infrastructure.pdb
+C:\Users\sahil\source\repos\NavtechAssessment\NavtechAssessment.Infrastructure\obj\Debug\net10.0\ref\NavtechAssessment.Infrastructure.dll

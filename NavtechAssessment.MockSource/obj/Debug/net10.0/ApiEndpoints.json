@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "NavtechAssessment.MockSource.Controllers.FieldsController",
+    "Method": "GetCustomFields",
+    "RelativePath": "api/customfields/{entity}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entity",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NavtechAssessment.MockSource.Controllers.FieldsController",
+    "Method": "GetDefaultFields",
+    "RelativePath": "api/defaultfields/{entity}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entity",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

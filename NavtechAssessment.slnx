@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="NavtechAssessment.API/NavtechAssessment.API.csproj" />
+  <Project Path="NavtechAssessment.Core/NavtechAssessment.Core.csproj" />
+  <Project Path="NavtechAssessment.Infrastructure/NavtechAssessment.Infrastructure.csproj" />
+  <Project Path="NavtechAssessment.MockSource/NavtechAssessment.MockSource.csproj" />
+  <Project Path="NavtechAssessment.Tests/NavtechAssessment.Tests.csproj" />
+</Solution>
